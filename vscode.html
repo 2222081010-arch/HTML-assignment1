@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HTML Tags Example Page</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 20px; }
+    section { border: 1px solid #ccc; padding: 15px; margin-bottom: 20px; }
+    h2 { color: darkblue; }
+    table, th, td { border: 1px solid black; border-collapse: collapse; padding: 5px; }
+    img { max-width: 200px; }
+  </style>
+</head>
+<body>
+
+  <h1>HTML Tags Example Page</h1>
+  <p>This page demonstrates <strong>different HTML tags</strong> in action.</p>
+  <hr>
+
+  <!-- Headings -->
+  <section>
+    <h2>Headings</h2>
+    <h1>Heading 1</h1>
+    <h2>Heading 2</h2>
+    <h3>Heading 3</h3>
+    <h4>Heading 4</h4>
+    <h5>Heading 5</h5>
+    <h6>Heading 6</h6>
+  </section>
+
+  <!-- Text formatting -->
+  <section>
+    <h2>Text Formatting</h2>
+    <p><b>Bold</b>, <i>Italic</i>, <u>Underline</u>, <mark>Highlighted</mark>, <small>Small text</small>, 
+       <del>Deleted</del>, <ins>Inserted</ins>, H<sub>2</sub>O, E = mc<sup>2</sup></p>
+    <blockquote>This is a blockquote element.</blockquote>
+    <q>Inline quotation example.</q>
+    <pre>
+This is preformatted text.
+Spaces and line breaks are preserved.
+    </pre>
+    <code>console.log("Hello World");</code>
+  </section>
+
+  <!-- Links & Media -->
+  <section>
+    <h2>Links & Media</h2>
+    <a href="https://www.example.com" target="_blank">Visit Example.com</a><br><br>
+    <img src="https://via.placeholder.com/150" alt="Sample Image"><br><br>
+    <audio controls>
+      <source src="sample.mp3" type="audio/mpeg">
+      Your browser does not support audio.
+    </audio><br><br>
+    <video controls width="300">
+      <source src="sample.mp4" type="video/mp4">
+      Your browser does not support video.
+    </video>
+  </section>
+
+  <!-- Lists -->
+  <section>
+    <h2>Lists</h2>
+    <h3>Unordered List</h3>
+    <ul>
+      <li>Apple</li>
+      <li>Banana</li>
+      <li>Orange</li>
+    </ul>
+
+    <h3>Ordered List</h3>
+    <ol>
+      <li>First</li>
+      <li>Second</li>
+      <li>Third</li>
+    </ol>
+
+    <h3>Definition List</h3>
+    <dl>
+      <dt>HTML</dt><dd>HyperText Markup Language</dd>
+      <dt>CSS</dt><dd>Cascading Style Sheets</dd>
+    </dl>
+  </section>
+
+  <!-- Table -->
+  <section>
+    <h2>Table</h2>
+    <table>
+      <caption>Sample Table</caption>
+      <tr>
+        <th>Name</th>
+        <th>Age</th>
+        <th>Country</th>
+      </tr>
+      <tr>
+        <td>Alice</td>
+        <td>22</td>
+        <td>USA</td>
+      </tr>
+      <tr>
+        <td>Bob</td>
+        <td>25</td>
+        <td>UK</td>
+      </tr>
+    </table>
+  </section>
+
+  <!-- Forms -->
+  <section>
+    <h2>Form Elements</h2>
+    <form>
+      <label for="name">Name:</label>
+      <input type="text" id="name" name="name"><br><br>
+
+      <label>Password:</label>
+      <input type="password" name="password"><br><br>
+
+      <label>Choose gender:</label>
+      <input type="radio" name="gender" value="male"> Male
+      <input type="radio" name="gender" value="female"> Female<br><br>
+
+      <label>Select hobbies:</label>
+      <input type="checkbox" name="hobby" value="reading"> Reading
+      <input type="checkbox" name="hobby" value="sports"> Sports<br><br>
+
+      <label for="country">Select Country:</label>
+      <select id="country" name="country">
+        <option>USA</option>
+        <option>UK</option>
+        <option>Bangladesh</option>
+      </select><br><br>
+
+      <textarea rows="4" cols="30">Type here...</textarea><br><br>
+
+      <input type="submit" value="Submit">
+    </form>
+  </section>
+
+  <!-- Semantic Tags -->
+  <section>
+    <h2>Semantic Tags</h2>
+    <header>Header Section</header>
+    <nav>Navigation Bar</nav>
+    <article>
+      <h3>Article Title</h3>
+      <p>This is an article section.</p>
+    </article>
+    <aside>Sidebar content</aside>
+    <footer>Footer Section</footer>
+  </section>
+
+  <!-- Special Characters -->
+  <section>
+    <h2>Special Characters</h2>
+    <p>&copy; 2025 Example Company &reg;</p>
+    <p>Less than: &lt; , Greater than: &gt; , Ampersand: &amp;</p>
+  </section>
+
+</body>
+</html>
